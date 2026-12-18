@@ -1,99 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tech Pulse Media</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            background-color: #f4f4f4;
-        }
-        header {
-            background-color: #4CAF50;
-            color: white;
-            padding: 1em;
-            text-align: center;
-            width: 100%;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-        header img {
-            max-width: 200px;
-            height: auto;
-            margin-bottom: 10px;
-        }
-        nav {
-            margin: 20px 0;
-        }
-        nav a {
-            margin: 0 15px;
-            text-decoration: none;
-            color: #4CAF50;
-            font-weight: bold;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
-        .container {
-            text-align: center;
-            padding: 20px;
-        }
-        .links {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .links a {
-            display: block;
-            margin: 10px 0;
-            padding: 10px 20px;
-            background-color: #4CAF50;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            width: 200px;
-            text-align: center;
-            transition: background-color 0.3s;
-        }
-        .links a:hover {
-            background-color: #45a049;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpenceTec • Marvel Rivals</title>
+<meta name="description" content="I main support until somebody has to tank. Watch my 43–3 Doctor Strange game, find my Marvel Rivals clips and see my PC setup.">
+<meta name="theme-color" content="#10111b">
+<meta property="og:title" content="SpenceTec • Marvel Rivals">
+<meta property="og:description" content="PC solo queue. Clutch saves &amp; questionable comms.">
+<meta property="og:image" content="https://techpulse.media/spencetec-14hp.jpg">
+<link rel="canonical" href="https://techpulse.media/links">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2310111b'/%3E%3Cpath d='M35 6H13L6 22h16l-2 5H6l-3 7h22l7-18H16l2-4h14Z' fill='%23ffdc46'/%3E%3C/svg%3E">
+<style>
+:root { color-scheme:dark; --gold:#ffdc46; --paper:#fafaff; --muted:#c3c5d8; --edge:#41435c; --ink:#10111b; }
+* { box-sizing:border-box }
+body { margin:0; min-height:100vh; min-height:100svh; display:grid; place-items:center; padding:clamp(1.45rem,6vh,5rem) 1.35rem; color:var(--paper); font-family:Arial,Helvetica,sans-serif; background:radial-gradient(ellipse at 12% 12%,#272349 0,transparent 52%),radial-gradient(ellipse at 95% 92%,#212442,transparent 55%),var(--ink); isolation:isolate }
+body::before,body::after { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none }
+body::before { background-image:radial-gradient(#a49bff44 1px,transparent 1.5px); background-size:7px 7px; mask-image:linear-gradient(135deg,#000,transparent 36%,transparent 73%,#000) }
+body::after { background:linear-gradient(119deg,transparent 12%,#b5a9ff08 12% 15%,transparent 15% 16%,#b5a9ff0a 16% 17%,transparent 17% 81%,#b5a9ff08 81% 88%,transparent 88%) }
+main { width:min(100%,60rem); min-width:0 }
+header { margin-bottom:1.65rem }
+.brand { display:flex; align-items:center; gap:.8rem }
+.mark { width:3.5rem; height:3rem; flex:none }
+h1 { margin:0; font-size:clamp(2.35rem,6.8vw,3.85rem); letter-spacing:-.065em; font-family:'Arial Black',Arial,sans-serif; font-weight:1000; line-height:1.08; transform:skew(-11deg); -webkit-text-stroke:.025em }
+h1 span { color:var(--gold) }
+.kicker { margin:0 0 0 auto; font:800 .77rem/1.5 Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; display:flex; align-items:center; gap:.7rem }
+.kicker i { transform:skew(-20deg); background:var(--gold); height:.78em; width:.32em }
+.tag { margin:.65rem 0 0; line-height:1.4; color:#dcddf0; font-size:clamp(.94rem,2vw,1.14rem) }
+.grid { display:grid; grid-template-columns:minmax(0,1.42fr) minmax(19.75rem,1fr); gap:1.5rem; align-items:start }
+a { text-decoration:none; color:inherit }
+a,summary { -webkit-tap-highlight-color:#ffdc4633; touch-action:manipulation }
+a:focus-visible,summary:focus-visible { outline:3px solid white; outline-offset:4px }
+.feature { display:block; background:var(--gold); color:#10111b; border-radius:.95rem; border:2px solid var(--gold); box-shadow:0 13px 38px #08071644 }
+.art { display:block; position:relative }
+.art img { display:block; width:100%; height:auto; border-radius:.83rem .83rem 0 0 }
+.time { position:absolute; bottom:.72rem; left:.75rem; background:#0a0b14ec; color:white; padding:.28rem .5rem; font:bold .76rem/1 Arial,sans-serif; font-variant-numeric:tabular-nums; border-radius:.28rem }
+.watch { display:flex; align-items:center; gap:.82rem; padding:.88rem 1rem; font-weight:800; letter-spacing:-.03em; font-size:clamp(1rem,2vw,1.24rem) }
+.play { height:2.35rem; width:2.35rem; flex:none }
+small { display:block; color:var(--muted); margin-top:.22rem; font-size:.86rem; font-weight:400; letter-spacing:0; line-height:1.24 }
+.watch small { margin:0 0 .23rem; color:#34301c; text-transform:uppercase; letter-spacing:.13em; font-size:.64rem; font-weight:800 }
+.stack { display:grid; gap:.8rem }
+.row,details { background:#222438; border:1px solid var(--edge); border-radius:.85rem }
+.row { display:flex; align-items:center; gap:1rem; padding:1rem 1.1rem; min-height:5.18rem; font-weight:700; font-size:1.12rem; letter-spacing:-.016em }
+.row .icon { flex:none; width:1.88rem; height:1.88rem }
+.arrow { flex:none; height:1.28rem; width:1.28rem; margin-left:auto; opacity:.85 }
+summary.row { cursor:pointer; background:none; border:0; list-style:none }
+summary::-webkit-details-marker { display:none }
+details[open] summary .arrow { transform:rotate(180deg) }
+details[open] { border-color:#ffdc4699 }
+dl { margin:0 1.08rem .75rem }
+dl div { border-top:1px solid var(--edge); padding:.74rem .12rem; display:flex; flex-wrap:wrap; gap:.38rem .7rem; justify-content:space-between; line-height:1.36 }
+dt { font-size:.85rem; color:var(--muted) }
+dd { font-weight:bold; font-size:.9rem; margin:0 }
+@media (hover:hover) {
+ .feature:hover { border-color:#fff1a0; background:#ffe877 }
+ a.row:hover,details:hover { border-color:#ffdc46be; background:#2c2e46 }
+ .row:hover .arrow { color:var(--gold); opacity:1 }
+}
+@media(max-width:50rem) {
+ body { padding:1.6rem 1.05rem 2rem }
+ main { max-width:29.5rem }
+ .brand { flex-wrap:wrap; justify-content:center; column-gap:.57rem; row-gap:.63rem }
+ .mark { width:2.7rem; height:2.42rem }
+ .kicker { flex-basis:100%; justify-content:center; font-size:.66rem; gap:.6rem }
+ header { margin-bottom:1.16rem; text-align:center }
+ .tag { margin:.42rem auto 0; font-size:.91rem; text-wrap:balance }
+ .grid { grid-template-columns:100%; gap:.95rem }
+ .stack { gap:.58rem }
+ .row { padding:.74rem .95rem; min-height:4rem; font-size:1.02rem; gap:.82rem }
+ .row .icon { width:1.6rem; height:1.6rem }
+ small { font-size:.81rem; margin-top:.14rem }
+ .watch { padding:.75rem .82rem; gap:.66rem; font-size:clamp(.95rem,4.3vw,1.14rem) }
+ .play { width:2.05rem; height:2.05rem }
+}
+@media(max-width:22rem) {
+ body { padding:1.15rem .75rem }
+ .row { padding:.66rem .72rem; gap:.65rem }
+ .watch { padding:.62rem .65rem; gap:.5rem }
+ .watch .arrow { display:none }
+ .tag { font-size:.87rem }
+}
+</style>
 </head>
 <body>
-
-<header>
-    <img src="Logo1-removebg.png" alt="Tech Pulse Media Logo">
-    <h1>Tech Pulse Media</h1>
-</header>
-
-<nav>
-    <a href="index.html">Home</a>
-    <a href="links.html">Links</a>
-</nav>
-
-<div class="container">
-
-    <!-- Links Page Content (content for links.html) -->
-    <!-- Save this section as links.html -->
-
-    <div id="links">
-        <h2>Links</h2>
-        <div class="links">
-            <a href="https://www.youtube.com/@TechPulseMedia0" target="_blank">YouTube</a>
-            <a href="https://www.tiktok.com/@techpulsemedia" target="_blank">TikTok</a>
-            <a href="https://www.instagram.com/techpulsemediaofficial/" target="_blank">Instagram</a>
-            <a href="https://www.facebook.com/SpenceTechNews" target="_blank">Facebook</a>
-        </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" fill="none"/></symbol>
+</svg>
+<main>
+  <header>
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 60 51" aria-hidden="true">
+        <path fill="#ffdc46" d="M57 2H14L4 29h29l-3 8H6L2 48h37l11-29H21l3-6h29Z"/>
+        <path fill="#fff" d="M50 26h8l-8 22h-8zM2 3h8L7 11H0Z"/>
+      </svg>
+      <h1>Spence<span>Tec</span></h1>
+      <p class="kicker">Marvel Rivals <i aria-hidden="true"></i> PC Solo Queue</p>
     </div>
-
-</div>
-
+    <p class="tag">I main support until somebody has to tank.</p>
+  </header>
+  <div class="grid">
+    <a class="feature" href="https://www.youtube.com/watch?v=DlZOpfRwbCc">
+      <span class="art">
+        <img src="spencetec-14hp.jpg" alt="14 HP. My supports saved me." width="1920" height="1080" fetchpriority="high">
+        <span class="time">8:30</span>
+      </span>
+      <span class="watch">
+        <svg class="play" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="currentColor"/><path fill="#ffdc46" d="M16 11.5 29 20l-13 8.5Z"/></svg>
+        <span><small>Full game on YouTube</small>Watch my 43–3 Strange game</span>
+        <svg class="arrow" aria-hidden="true"><use href="#out"/></svg>
+      </span>
+    </a>
+    <nav class="stack" aria-label="Find me and my setup">
+      <a class="row" href="https://www.youtube.com/@SpenceTecc">
+        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><rect y="5" width="32" height="22" rx="6.5" fill="#ff293b"/><path d="M13 10.8 22 16 13 21.2Z" fill="white"/></svg>
+        <span>YouTube<small>@SpenceTecc</small></span>
+        <svg class="arrow" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a class="row" href="https://www.tiktok.com/@spencetec">
+        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path id="note" d="M17 3h4.6c.5 4 2.9 6.5 7 6.8v4.9c-2.7-.1-5-1-7-2.4v8.9a8.8 8.8 0 1 1-7.8-8.7v5a3.95 3.95 0 1 0 3.2 3.8Z" fill="#23e7e2" transform="translate(-1.5 -1)"/><use href="#note" x="3" y="2" style="filter:hue-rotate(164deg)"/><path fill="white" d="M17 3h4.6c.5 4 2.9 6.5 7 6.8v4.9c-2.7-.1-5-1-7-2.4v8.9a8.8 8.8 0 1 1-7.8-8.7v5a3.95 3.95 0 1 0 3.2 3.8Z"/></svg>
+        <span>TikTok<small>@spencetec</small></span>
+        <svg class="arrow" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <details>
+        <summary class="row">
+          <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="#ffdc46" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4.5" width="27" height="18.5" rx="2.3"/><path d="M16 23v5M10 28h12M6.5 18.5h19"/></svg>
+          <span>My gaming setup<small>PC, headset &amp; recording</small></span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+        </summary>
+        <dl>
+          <div><dt>Laptop</dt><dd>Lenovo Legion Pro 7 16IAX10H</dd></div>
+          <div><dt>Graphics</dt><dd>GeForce RTX 5080 Laptop GPU</dd></div>
+          <div><dt>Comms</dt><dd>Poly Savi 8210 UC</dd></div>
+          <div><dt>Recording</dt><dd>Outplayed</dd></div>
+        </dl>
+      </details>
+      <a class="row" href="https://www.instagram.com/techpulsemediaofficial/">
+        <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="url(#insta)" stroke-width="2.8" aria-hidden="true">
+          <defs><linearGradient id="insta" x1="0" y1="1" x2=".7" y2="0"><stop stop-color="#ffcc58"/><stop offset=".53" stop-color="#ff547d"/><stop offset="1" stop-color="#c48bff"/></linearGradient></defs>
+          <rect x="3" y="3" width="26" height="26" rx="8"/><circle cx="16" cy="16" r="6.2"/><circle cx="23.4" cy="8.6" r="1.6" stroke="none" fill="#e684ec"/>
+        </svg>
+        <span>Business inquiries<small>DM me on Instagram</small></span>
+        <svg class="arrow" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+    </nav>
+  </div>
+</main>
 </body>
 </html>
