@@ -80,6 +80,15 @@ dd { font-weight:bold; font-size:.9rem; margin:0 }
  .watch .arrow { display:none }
  .tag { font-size:.87rem }
 }
+
+.networks {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.social {display:flex;flex-direction:column;align-items:flex-start;gap:.65rem;padding:.95rem 1rem;
+background:#222438;border:1px solid var(--edge);border-radius:.85rem;font-weight:700;position:relative}
+.social:hover,.social:focus-visible {border-color:var(--gold);background:#2c2e46}
+.social::after {content:"↗";position:absolute;right:.85rem;top:.8rem;font-size:1.1rem;color:var(--muted)}
+.social .icon {width:1.6rem;height:1.6rem}
+@media(max-width:50rem){.networks{gap:.58rem}.social{padding:.75rem .9rem;gap:.4rem}}
+@media(max-width:22rem){.social{padding:.65rem}.social small{font-size:.74rem}}
 </style>
 </head>
 <body>
@@ -111,16 +120,15 @@ dd { font-weight:bold; font-size:.9rem; margin:0 }
       </span>
     </a>
     <nav class="stack" aria-label="Find me and my setup">
-      <a class="row" href="https://www.youtube.com/@SpenceTecc">
-        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><rect y="5" width="32" height="22" rx="6.5" fill="#ff293b"/><path d="M13 10.8 22 16 13 21.2Z" fill="white"/></svg>
-        <span>YouTube<small>@SpenceTecc</small></span>
-        <svg class="arrow" aria-hidden="true"><use href="#out"/></svg>
-      </a>
-      <a class="row" href="https://www.tiktok.com/@spencetec">
-        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path id="note" d="M17 3h4.6c.5 4 2.9 6.5 7 6.8v4.9c-2.7-.1-5-1-7-2.4v8.9a8.8 8.8 0 1 1-7.8-8.7v5a3.95 3.95 0 1 0 3.2 3.8Z" fill="#23e7e2" transform="translate(-1.5 -1)"/><use href="#note" x="3" y="2" style="filter:hue-rotate(164deg)"/><path fill="white" d="M17 3h4.6c.5 4 2.9 6.5 7 6.8v4.9c-2.7-.1-5-1-7-2.4v8.9a8.8 8.8 0 1 1-7.8-8.7v5a3.95 3.95 0 1 0 3.2 3.8Z"/></svg>
-        <span>TikTok<small>@spencetec</small></span>
-        <svg class="arrow" aria-hidden="true"><use href="#out"/></svg>
-      </a>
+      <div class="networks">
+        <a class="social" href="https://www.youtube.com/@SpenceTecc"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><rect y="5" width="32" height="22" rx="6.5" fill="#ff293b"/><path d="M13 10.8 22 16 13 21.2Z" fill="white"/></svg><span>YouTube<small>@SpenceTecc</small></span></a>
+        <a class="social" href="https://www.tiktok.com/@spencetec"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path id="note" d="M17 3h4.6c.5 4 2.9 6.5 7 6.8v4.9c-2.7-.1-5-1-7-2.4v8.9a8.8 8.8 0 1 1-7.8-8.7v5a3.95 3.95 0 1 0 3.2 3.8Z" fill="#23e7e2" transform="translate(-1.5 -1)"/><use href="#note" x="3" y="2" style="filter:hue-rotate(164deg)"/><path fill="white" d="M17 3h4.6c.5 4 2.9 6.5 7 6.8v4.9c-2.7-.1-5-1-7-2.4v8.9a8.8 8.8 0 1 1-7.8-8.7v5a3.95 3.95 0 1 0 3.2 3.8Z"/></svg><span>TikTok<small>@spencetec</small></span></a>
+        <a class="social" href="https://www.instagram.com/spencetecgg/"><svg class="icon" viewBox="0 0 32 32" fill="none" stroke="url(#instaSocial)" stroke-width="2.8" aria-hidden="true">
+          <defs><linearGradient id="instaSocial" x1="0" y1="1" x2=".7" y2="0"><stop stop-color="#ffcc58"/><stop offset=".53" stop-color="#ff547d"/><stop offset="1" stop-color="#c48bff"/></linearGradient></defs>
+          <rect x="3" y="3" width="26" height="26" rx="8"/><circle cx="16" cy="16" r="6.2"/><circle cx="23.4" cy="8.6" r="1.6" stroke="none" fill="#e684ec"/>
+        </svg><span>Instagram<small>@spencetecgg</small></span></a>
+        <a class="social" href="https://x.com/SpenceTecGG"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 3h8.4l7.05 9.48L25.72 3H29l-10.11 11.43L30 29h-8.48l-7.69-10.23L4.78 29H1.5l10.89-12.17ZM6.7 5.3l16 21.4h2.63L9.23 5.3Z"/></svg><span>X<small>@SpenceTecGG</small></span></a>
+      </div>
       <details>
         <summary class="row">
           <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="#ffdc46" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4.5" width="27" height="18.5" rx="2.3"/><path d="M16 23v5M10 28h12M6.5 18.5h19"/></svg>
