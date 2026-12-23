@@ -3,9 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SpenceTec • Marvel Rivals</title>
-<meta name="description" content="Marvel Rivals from a support main who keeps ending up on tank. Full games, voice chat, and my PC setup.">
+<title>SpenceTec • Variety gaming on PC and PS5</title>
 <meta name="theme-color" content="#0e1019">
+<link rel="canonical" href="https://spencetecgg.com/">
+<meta name="description" content="Different games. Same questionable decisions. Watch my full games and quick clips, then check out my PC and PS5 setup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://spencetecgg.com/">
+<meta property="og:title" content="SpenceTec • Variety gaming on PC and PS5">
+<meta property="og:description" content="Different games. Same questionable decisions. Watch my full games and quick clips, then check out my PC and PS5 setup.">
+<meta property="og:image" content="https://spencetecgg.com/spencetec-variety.png">
+<meta property="og:image:alt" content="SpenceTec above a neon skyline">
 <style>
 :root{--ink:#0e1019;--gold:#ffdc46;--paper:#f5f4ee;--muted:#c5cad9;--line:#404556;color-scheme:dark}
 *{box-sizing:border-box}
@@ -25,35 +32,16 @@ h1 span,h2 em{color:var(--gold);font-style:normal}
 nav{gap:clamp(1rem,3.4vw,2.75rem);font-size:.93rem;font-weight:650}
 nav a:last-child{padding:.55rem .95rem;border:1px solid var(--line);border-radius:5px}
 .headline{font:400 clamp(3.2rem,6.25vw,5.9rem)/.98 Impact,Haettenschweiler,'Arial Narrow Bold','Arial Black',sans-serif;letter-spacing:-.015em;text-transform:uppercase;transform:skew(-8deg);margin-left:.05em}
-.hero{position:relative;isolation:isolate;overflow:hidden;background:#12121e;border-block:1px solid #36384d}
-.hero img{position:absolute;z-index:-3;right:-9%;top:-30%;height:156%;width:70%;object-fit:cover;object-position:7% 56%;mask-image:linear-gradient(90deg,transparent,#000 27%)}
-.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none}
-.hero:before{background:linear-gradient(98deg,#0e1019 7%,#141520 30%,#10121bd4 40%,#13152233 66%,transparent 94%),linear-gradient(transparent 65%,#10121bd6)}
-.hero:after{background:radial-gradient(#b6bcff40 1px,transparent 1.5px) 0 0/7px 7px;mask-image:linear-gradient(130deg,#000,transparent 37%)}
-.copy{position:relative;padding-block:clamp(3.5rem,6vw,5.7rem);padding-left:1.1%}
 .label{font-size:.77rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:.75rem}
 .label:before{content:"";width:1.6em;height:.9em;transform:skew(-21deg);background:repeating-linear-gradient(90deg,var(--gold) 0 .35em,transparent .35em .57em)}
-.copy h2{margin-block:1.15rem 1.25rem}
-.copy p:not(.label){max-width:29rem;text-wrap:balance;color:#eef1ff;font-size:1.1rem;margin-bottom:1.65rem;text-shadow:0 2px 4px #10121b}
 .watch{display:inline-flex;align-items:center;gap:.8rem;color:#12131b;background:var(--gold);font-weight:800;padding:1rem 1.35rem;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%)}
 .watch svg{width:14px}
 .watch span{font-size:.82rem;border-left:1px solid #8a7428;padding-left:.7rem}
 .watch:hover{background:#fff2ad;color:var(--ink)}
-.score{position:absolute;right:0;bottom:1.6rem;font-size:.8rem;font-weight:700;letter-spacing:.13em;text-align:right;text-shadow:0 2px 6px #09090e}
-.score b{display:block;font:italic clamp(2.9rem,5vw,5rem)/1.1 Impact,'Arial Black',sans-serif;letter-spacing:-.015em}
 section.shell{padding-block:3.3rem}
 .heading{margin:0 0 1.65rem}
 .heading h2,.kit h2{font-size:clamp(2rem,4vw,3.15rem)}
 .heading a{font-size:.93rem;font-weight:650}
-.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.5rem)}
-.media{display:block;aspect-ratio:1.45;position:relative;background:#23273a;overflow:hidden;border-radius:.5rem}
-.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 51%}
-.media .jub{object-position:50% 40%}
-.media .last{object-position:50% 57%}
-.media small{position:absolute;bottom:12px;right:12px;background:#0e1019e8;line-height:1;padding:.5rem .63rem;border-radius:.3rem;color:white;font-weight:700}
-.media small:before{content:"▶";font-size:.72rem;color:var(--gold);margin-right:.45rem}
-.clips h3{font-size:clamp(1.05rem,1.8vw,1.42rem);line-height:1.18;letter-spacing:-.02em}
-.clips p{margin:1rem 0 .25rem;color:var(--gold);font-size:.7rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800}
 .kit{background:#1b1d2c;padding:2.7rem 0}
 .kit .shell{display:grid;grid-template-columns:1fr 1.65fr;gap:1.75rem;align-items:center}
 .kit h2{margin-top:.6rem}
@@ -65,33 +53,102 @@ footer div{display:flex;gap:1.45rem;flex-wrap:wrap}
 footer>a{color:var(--gold)}
 @media(max-width:780px){
  header{min-height:70px}.brand{gap:.43rem}h1{font-size:1.7rem}.mark{width:30px}
- .hero img{width:100%;height:78%;top:-15%;right:0;object-position:48% 56%;mask-image:none}
- .hero:before{background:linear-gradient(180deg,#10131a14 4%,#10131a20 20%,#11131cf7 56%,#11131c 100%)}
- .hero:after{display:none}
- .copy{padding:clamp(12rem,56vw,17rem) 0 2rem .3rem}
- .copy h2{font-size:clamp(2.65rem,10.6vw,4.4rem);margin:.72rem 0 .86rem;letter-spacing:-.02em}
  .label{font-size:.65rem}
- .copy p:not(.label){font-size:1rem;margin:0 0 1.12rem}
- .score{font-size:.6rem;bottom:auto;top:1.6rem}
- .score b{font-size:2.5rem}
  nav{gap:.9rem;font-size:.84rem}nav a:last-child{display:none}
  .heading a{font-size:.79rem}
  .kit .shell{grid-template-columns:1fr}
  section.shell{padding-block:2rem}.heading{margin-bottom:1.15rem}
 }
 @media(max-width:565px){
- .clips{grid-template-columns:1fr;gap:.9rem}
- .clips a{display:grid;grid-template-columns:37% 1fr;gap:1rem;align-items:center}
- .media{aspect-ratio:1.14}
- .media small{font-size:.7rem;right:.34rem;bottom:.34rem;padding:.34rem}
- .clips p{margin:0 0 .35rem;font-size:.64rem}
- .clips h3{font-size:1.1rem}
  .heading h2{font-size:1.95rem}.heading a{font-size:.75rem}
  dd{font-size:.91rem}
  footer{font-size:.9rem}
  .kit{padding:2rem 0}
 }
-@media(max-width:370px){nav a:first-child{display:none}.heading h2{font-size:1.62rem}.heading a{font-size:.7rem}.watch{font-size:.92rem}}
+@media(max-width:370px){.heading h2{font-size:1.62rem}.heading a{font-size:.7rem}.watch{font-size:.92rem}}
+html {scroll-padding-top:1rem}
+header.shell {min-height:64px}
+.brand h1 {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hero {text-align:center;isolation:isolate;overflow:hidden;background:var(--ink)}
+.hero>img {display:block;width:min(100%,1500px);height:auto;margin:auto;mask-image:linear-gradient(180deg,black 62%,transparent 100%)}
+.copy {position:relative;margin-top:max(-6vw,-90px);padding-bottom:1rem}
+.copy .label {justify-content:center;gap:.6rem;color:var(--paper);text-shadow:0 1px 4px #090a18}
+.copy .label:after {content:"";height:.9em;width:1.6em;transform:skew(-21deg);background:repeating-linear-gradient(90deg,var(--gold) 0 .35em,transparent .35em .57em)}
+.copy h2 {font-size:clamp(1.85rem,4.45vw,4rem);margin:1rem auto 1.55rem;line-height:1.05;text-wrap:balance}
+.actions {display:flex;justify-content:center;gap:.75rem}
+.actions .watch {padding:.81rem 1.6rem}
+.actions .watch:last-child {background:#34285b;color:#fff}
+.actions .watch:last-child:hover {background:#59428e}
+@media(min-width:1501px) {
+ .hero>img {mask-image:linear-gradient(180deg,black 62%,transparent 100%),linear-gradient(90deg,transparent,black 11%,black 89%,transparent);mask-composite:intersect}
+}
+@media(max-width:960px) {
+ .copy h2 {font-size:clamp(1.7rem,5.6vw,3rem)}
+ .copy h2 em {display:block}
+}
+@media(max-width:620px) {
+ .hero>img {width:132%;max-width:none;margin-left:-16%}
+ .copy {padding:0;margin-top:-4vw}
+ .copy .label {font-size:.62rem;gap:.4rem;letter-spacing:.13em}
+ .copy h2 {font-size:clamp(1.48rem,6.3vw,2.55rem);margin:.8rem auto 1.15rem}
+ .actions {gap:.4rem}
+ .actions .watch {padding:.8rem 1.2rem;font-size:.89rem}
+ header.shell {min-height:55px}
+}
+.library + .library {border-top:1px solid var(--line)}
+.matches,.picks {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1rem,2.35vw,1.9rem)}
+.picks {grid-template-columns:repeat(3,minmax(0,1fr))}
+.earlier {margin-top:2rem}
+.earlier:empty {display:none}
+.playcard {display:flex; flex-direction:column; border-radius:.76rem; overflow:hidden; background:#191c2b; border:1px solid #34394d}
+.playcard a:focus-visible {outline-offset:-4px}
+.playcard>a:first-child {display:block; flex:auto}
+.photo {aspect-ratio:16/9; position:relative; background:#10121c}
+.photo img {width:100%; height:100%; object-fit:cover; display:block;position:absolute}
+.length {position:absolute; right:.7rem; bottom:.7rem; border-radius:.32rem; background:#0b0d18e8; font-size:.79rem; padding:.24rem .42rem; font-weight:700; color:white}
+.info {padding:1.1rem 1.3rem 1.2rem}
+.info p {font-size:.71rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin:0 0 .35rem}
+.info h3 {font-size:clamp(1.12rem,1.7vw,1.46rem); line-height:1.15; letter-spacing:-.02em; text-wrap:balance}
+.destination {display:block; margin-top:.72rem; font-size:.85rem; color:#c5cad9}
+.pair {margin:0 1.3rem; padding:1rem 0; border-top:1px solid var(--line); font-size:.91rem; font-weight:600}
+.pair b {color:var(--gold); margin-right:.7rem}
+.picks .photo img {object-position:center 46%}
+.picks .photo {aspect-ratio:9/14}
+header nav a {padding-block:.78rem; white-space:nowrap}
+.picks .info h3 {font-size:1.2rem}
+@media(max-width:780px){
+ .info{padding:.85rem}
+ .info p{font-size:.63rem}
+ .pair{margin:0 .85rem; padding:.75rem 0; font-size:.84rem}
+ .pair b{display:block; margin-bottom:.15rem}
+ .picks{grid-template-columns:1fr; gap:.85rem}
+ .picks .playcard>a:first-child {display:grid; grid-template-columns:32% 1fr; align-items:center}
+ .picks .photo {aspect-ratio:1/1.18}
+ .picks .info h3{font-size:1.08rem}
+ .earlier{margin-top:1rem}
+ .destination {font-size:.77rem}
+}
+@media(max-width:565px){
+ .matches {grid-template-columns:1fr}
+ .heading h2 {font-size:1.78rem}
+ .heading a {font-size:.74rem}
+ .picks .info h3 {font-size:1rem}
+ nav {gap:.78rem}
+ .pair b {display:inline-block}
+ .length {font-size:.71rem; right:.5rem; bottom:.5rem}
+ .heading{gap:.4rem}
+ .picks .photo{aspect-ratio:9/14; min-height:100%}
+}
+@media(max-width:370px){
+ header {gap:.4rem}
+ nav {gap:.56rem; font-size:.77rem}
+ .heading h2 {font-size:1.55rem}
+ h1 {font-size:1.25rem}
+ .mark {width:24px}
+ .info {padding:.72rem}
+ .heading a {font-size:.7rem}
+}
+
 </style></head>
 <body>
 <header class="shell">
@@ -100,29 +157,63 @@ footer>a{color:var(--gold)}
         <path fill="#fff" d="M50 26h8l-8 22h-8zM2 3h8L7 11H0Z"/>
       </svg>
       <h1>Spence<span>Tec</span></h1></div>
-<nav aria-label="Main"><a href="#reels">Clips</a><a href="#setup">My setup</a><a href="https://www.youtube.com/@SpenceTecc">YouTube ↗</a></nav>
+<nav aria-label="Main"><a href="#games">Games</a><a href="#reels">Clips</a><a href="#setup">Setup</a><a href="https://www.youtube.com/@SpenceTecc">YouTube ↗</a></nav>
 </header>
 <main>
 <section class="hero">
-<img src="strange.jpg" alt="Doctor Strange casting his ultimate during the match" fetchpriority="high">
-<div class="shell copy">
-<p class="label">Marvel Rivals &nbsp; / &nbsp; PC solo queue</p>
-<h2 class="headline">I became the tank<br><em>I hate healing.</em></h2>
-<p>I main support until somebody has to tank. This time my supports kept me alive on 14 HP.</p>
-<a class="watch" href="https://www.youtube.com/watch?v=DlZOpfRwbCc"><svg aria-hidden="true" viewBox="0 0 14 16"><path d="M1 1 13 8 1 15Z" fill="currentColor"/></svg>Watch the full game <span>8:30</span></a>
-<div class="score"><b>43–3</b>DOCTOR STRANGE</div>
-</div>
-</section>
-<section id="reels" class="shell">
-<div class="heading"><h2 class="headline">The highlights</h2><a href="https://www.instagram.com/spencetecgg/reels/">All Reels ↗</a></div>
-<div class="clips">
-<a href="https://www.instagram.com/spencetecgg/reel/DhCBH-zJCqq/"><span class="media"><img src="support.jpg" alt="Doctor Strange casting his ultimate"><small>0:16</small></span><div><p>Doctor Strange</p><h3>I main support. I know who to ult.</h3></div></a>
-<a href="https://www.instagram.com/spencetecgg/reel/DhEvMpyJZju/"><span class="media"><img class="jub" src="jubilee.jpg" alt="Jubilee and the team chat"><small>0:21</small></span><div><p>Jubilee</p><h3>“No heals, man.” Then Rocket got on mic.</h3></div></a>
-<a href="https://www.instagram.com/spencetecgg/reel/Dg_4a7tpDZN/"><span class="media"><img class="last" src="last-hit.jpg" alt="Doctor Strange in a fight at low health"><small>0:26</small></span><div><p>Doctor Strange</p><h3>From 14 HP to a triple KO.</h3></div></a>
-</div>
-</section>
-<section class="kit" id="setup"><div class="shell"><div><p class="label">Behind the comms</p><h2 class="headline">My gaming setup</h2></div>
-<dl><div><dt>Laptop</dt><dd>Lenovo Legion Pro 7 16IAX10H</dd></div><div><dt>Graphics</dt><dd>GeForce RTX 5080 Laptop GPU</dd></div><div><dt>Headset</dt><dd>Poly Savi 8210 UC</dd></div><div><dt>Recording</dt><dd>Outplayed</dd></div></dl>
+      <img src="spencetec-skyline.webp" width="1500" height="500" alt="" fetchpriority="high">
+      <div class="shell copy">
+        <p class="label">Variety gaming &nbsp; / &nbsp; PC + PS5</p>
+        <h2 class="headline">Different games. <em>Same questionable decisions.</em></h2>
+        <div class="actions"><a class="watch" href="#games">Full games ↓</a>
+          <a class="watch" href="#reels">Quick clips ↓</a></div>
+      </div>
+    </section>
+    <section class="shell library" id="games">
+      <div class="heading"><h2 class="headline">Full games</h2>
+      <a href="https://www.youtube.com/@SpenceTecc/videos">All on YouTube ↗</a></div>
+      <div class="matches"><article class="playcard"><a href="https://www.youtube.com/watch?v=01NY1z49K88">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-01NY1z49K88.webp" alt=""><span class="length">6:10</span></div>
+          <div class="info"><p>GTA 6 · Brooks Boatworks</p><h3>Two Safes. One Truck.</h3>
+          <span class="destination">Full game on YouTube ↗</span></div></a></article>
+<article class="playcard"><a href="https://www.youtube.com/watch?v=EaZhciJMm2g">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-EaZhciJMm2g.webp" alt=""><span class="length">14:36</span></div>
+          <div class="info"><p>Marvel Rivals · Doctor Strange</p><h3>42–7 and 51,212 damage blocked</h3>
+          <span class="destination">Full game on YouTube ↗</span></div></a></article></div>
+      <div class="matches earlier"><article class="playcard"><a href="https://www.youtube.com/watch?v=prV1dMRkevU">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-prV1dMRkevU.webp" alt=""><span class="length">2:46</span></div>
+          <div class="info"><p>GTA 6 · June Warehouse</p><h3>No alarms. Kept the truck.</h3>
+          <span class="destination">Full game on YouTube ↗</span></div></a></article>
+<article class="playcard"><a href="https://www.youtube.com/watch?v=tNsYYlczFUo">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-tNsYYlczFUo.webp" alt=""><span class="length">4:44</span></div>
+          <div class="info"><p>GTA 6 · Kingpin Bowling</p><h3>I got a stealth bonus. Then I went to the roof.</h3>
+          <span class="destination">Full game on YouTube ↗</span></div></a><a class="pair" href="https://www.youtube.com/shorts/y4Si7xceZCM"><b>Short · 0:23</b> I remembered the silencer 8 shots too late. ↗</a></article>
+<article class="playcard"><a href="https://www.youtube.com/watch?v=98TgYmAvlMo">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-98TgYmAvlMo.webp" alt=""><span class="length">9:51</span></div>
+          <div class="info"><p>Marvel Rivals · Jubilee</p><h3>I told my team to ignore Angela. She found me.</h3>
+          <span class="destination">Full game on YouTube ↗</span></div></a><a class="pair" href="https://www.youtube.com/shorts/USYrchMlEug"><b>Short · 0:27</b> I asked my team for five seconds. ↗</a></article>
+<article class="playcard"><a href="https://www.youtube.com/watch?v=DlZOpfRwbCc">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-DlZOpfRwbCc.webp" alt=""><span class="length">8:31</span></div>
+          <div class="info"><p>Marvel Rivals · Doctor Strange</p><h3>43–3. I became the tank I hate healing.</h3>
+          <span class="destination">Full game on YouTube ↗</span></div></a></article></div>
+    </section>
+    <section id="reels" class="shell library">
+      <div class="heading"><h2 class="headline">Quick clips</h2><a href="https://www.instagram.com/spencetecgg/reels/">All Reels ↗</a></div>
+      <div class="picks"><article class="playcard"><a href="https://www.youtube.com/shorts/N1QObE0hm7c">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-N1QObE0hm7c.webp" alt=""><span class="length">0:38</span></div>
+          <div class="info"><p>Marvel Rivals</p><h3>Our Namor begged for ONE kill.</h3>
+          <span class="destination">Short on YouTube ↗</span></div></a></article>
+<article class="playcard"><a href="https://www.youtube.com/shorts/ySkCDockwn0">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-ySkCDockwn0.webp" alt=""><span class="length">0:12</span></div>
+          <div class="info"><p>GTA 6</p><h3>I bought a $9 shirt and she changed her mind.</h3>
+          <span class="destination">Short on YouTube ↗</span></div></a></article>
+<article class="playcard"><a href="https://www.youtube.com/shorts/msg7zgE0i8o">
+          <div class="photo"><img loading="lazy" decoding="async" src="yt-msg7zgE0i8o.webp" alt=""><span class="length">0:21</span></div>
+          <div class="info"><p>Marvel Rivals</p><h3>“No heals, man.” Then Rocket got on mic.</h3>
+          <span class="destination">Short on YouTube ↗</span></div></a></article></div>
+    </section>
+    <section class="kit" id="setup"><div class="shell"><div><p class="label">Behind the comms</p><h2 class="headline">My gaming setup</h2></div>
+<dl><div><dt>Laptop</dt><dd>Lenovo Legion Pro 7 16IAX10H</dd></div><div><dt>Graphics</dt><dd>GeForce RTX 5080 Laptop GPU</dd></div><div><dt>Headset</dt><dd>Poly Savi 8210 UC</dd></div><div><dt>PC recording</dt><dd>Outplayed</dd></div><div><dt>Console</dt><dd>PlayStation 5</dd></div><div><dt>Console recording</dt><dd>PS5 Create button</dd></div></dl>
 </div></section>
 </main>
 <footer class="shell"><div><a href="https://www.youtube.com/@SpenceTecc">YouTube ↗</a><a href="https://www.tiktok.com/@spencetec">TikTok ↗</a><a href="https://www.instagram.com/spencetecgg/">Instagram ↗</a><a href="https://x.com/SpenceTecGG">X ↗</a></div><a href="https://www.instagram.com/spencetecgg/">Business inquiries via Instagram DM ↗</a></footer>

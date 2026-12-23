@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpenceTec • Marvel Rivals</title>
-<meta name="description" content="I main support until somebody has to tank. Watch my 43–3 Doctor Strange game, find my Marvel Rivals clips and see my PC setup.">
+<title>SpenceTec • Games, setup and socials</title>
 <meta name="theme-color" content="#10111b">
-<meta property="og:title" content="SpenceTec • Marvel Rivals">
-<meta property="og:description" content="PC solo queue. Clutch saves &amp; questionable comms.">
-<meta property="og:image" content="https://spencetecgg.com/spencetec-14hp.jpg">
-<link rel="canonical" href="https://spencetecgg.com/links">
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2310111b'/%3E%3Cpath d='M35 6H13L6 22h16l-2 5H6l-3 7h22l7-18H16l2-4h14Z' fill='%23ffdc46'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://spencetecgg.com/links">
+<meta name="description" content="Watch my latest full games, browse clips, see my PC and PS5 setup or find me on social.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://spencetecgg.com/links">
+<meta property="og:title" content="SpenceTec • Games, setup and socials">
+<meta property="og:description" content="Watch my latest full games, browse clips, see my PC and PS5 setup or find me on social.">
+<meta property="og:image" content="https://spencetecgg.com/spencetec-variety.png">
+<meta property="og:image:alt" content="SpenceTec above a neon skyline">
 <style>
 :root { color-scheme:dark; --gold:#ffdc46; --paper:#fafaff; --muted:#c3c5d8; --edge:#41435c; --ink:#10111b; }
 * { box-sizing:border-box }
@@ -31,14 +35,7 @@ h1 span { color:var(--gold) }
 a { text-decoration:none; color:inherit }
 a,summary { -webkit-tap-highlight-color:#ffdc4633; touch-action:manipulation }
 a:focus-visible,summary:focus-visible { outline:3px solid white; outline-offset:4px }
-.feature { display:block; background:var(--gold); color:#10111b; border-radius:.95rem; border:2px solid var(--gold); box-shadow:0 13px 38px #08071644 }
-.art { display:block; position:relative }
-.art img { display:block; width:100%; height:auto; border-radius:.83rem .83rem 0 0 }
-.time { position:absolute; bottom:.72rem; left:.75rem; background:#0a0b14ec; color:white; padding:.28rem .5rem; font:bold .76rem/1 Arial,sans-serif; font-variant-numeric:tabular-nums; border-radius:.28rem }
-.watch { display:flex; align-items:center; gap:.82rem; padding:.88rem 1rem; font-weight:800; letter-spacing:-.03em; font-size:clamp(1rem,2vw,1.24rem) }
-.play { height:2.35rem; width:2.35rem; flex:none }
-small { display:block; color:var(--muted); margin-top:.22rem; font-size:.86rem; font-weight:400; letter-spacing:0; line-height:1.24 }
-.watch small { margin:0 0 .23rem; color:#34301c; text-transform:uppercase; letter-spacing:.13em; font-size:.64rem; font-weight:800 }
+small{display:block;color:var(--muted);margin-top:.22rem;font-size:.86rem;font-weight:400;letter-spacing:0;line-height:1.24}
 .stack { display:grid; gap:.8rem }
 .row,details { background:#222438; border:1px solid var(--edge); border-radius:.85rem }
 .row { display:flex; align-items:center; gap:1rem; padding:1rem 1.1rem; min-height:5.18rem; font-weight:700; font-size:1.12rem; letter-spacing:-.016em }
@@ -53,7 +50,6 @@ dl div { border-top:1px solid var(--edge); padding:.74rem .12rem; display:flex; 
 dt { font-size:.85rem; color:var(--muted) }
 dd { font-weight:bold; font-size:.9rem; margin:0 }
 @media (hover:hover) {
- .feature:hover { border-color:#fff1a0; background:#ffe877 }
  a.row:hover,details:hover { border-color:#ffdc46be; background:#2c2e46 }
  .row:hover .arrow { color:var(--gold); opacity:1 }
 }
@@ -70,14 +66,10 @@ dd { font-weight:bold; font-size:.9rem; margin:0 }
  .row { padding:.74rem .95rem; min-height:4rem; font-size:1.02rem; gap:.82rem }
  .row .icon { width:1.6rem; height:1.6rem }
  small { font-size:.81rem; margin-top:.14rem }
- .watch { padding:.75rem .82rem; gap:.66rem; font-size:clamp(.95rem,4.3vw,1.14rem) }
- .play { width:2.05rem; height:2.05rem }
 }
 @media(max-width:22rem) {
  body { padding:1.15rem .75rem }
  .row { padding:.66rem .72rem; gap:.65rem }
- .watch { padding:.62rem .65rem; gap:.5rem }
- .watch .arrow { display:none }
  .tag { font-size:.87rem }
 }
 
@@ -89,6 +81,33 @@ background:#222438;border:1px solid var(--edge);border-radius:.85rem;font-weight
 .social .icon {width:1.6rem;height:1.6rem}
 @media(max-width:50rem){.networks{gap:.58rem}.social{padding:.75rem .9rem;gap:.4rem}}
 @media(max-width:22rem){.social{padding:.65rem}.social small{font-size:.74rem}}
+.picks { display:grid; gap:.82rem; min-width:0 }
+.picks h2 { font-size:.73rem; line-height:1.3; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin:.25rem 0 .05rem }
+.pick { display:flex; gap:clamp(.6rem,1.4vw,1rem); align-items:center; padding:.85rem; border-radius:.85rem; background:#1c1f32; border:1px solid #40435b; transition:border-color .15s }
+.pick:hover { border-color:var(--gold) }
+.poster { display:block; position:relative; flex:none; width:42%; }
+.poster img {display:block; width:100%; height:auto; aspect-ratio:16/9; border-radius:.45rem; object-fit:cover }
+.details { display:grid; gap:.36rem; min-width:0 }
+.game { color:var(--gold); text-transform:uppercase; letter-spacing:.09em; font-weight:800; font-size:.7rem }
+.details strong { font-size:clamp(1.04rem,1.63vw,1.28rem); letter-spacing:-.035em; line-height:1.1; text-wrap:balance }
+.small { color:var(--muted); font-size:.8rem }
+.go { color:var(--muted); margin-left:auto; align-self:flex-start; font-size:1.05rem }
+.explore { display:flex; align-items:center; justify-content:space-between; gap:.6rem; background:var(--gold); color:#11121c; padding:.96rem 1.2rem; border-radius:.78rem; font-size:1.07rem; font-weight:800; letter-spacing:-.02em }
+.explore span {font-size:1.5rem; line-height:1}
+.explore:hover {background:#ffec9c}
+@media(max-width:50rem){
+ .pick {padding:.65rem; gap:.7rem}
+ .details strong {font-size:1rem}
+ .small {font-size:.73rem}
+ .picks {gap:.65rem}
+ .go {display:none}
+ .poster {width:40%}
+ .game {font-size:.62rem}
+ .explore {font-size:1rem; padding:.82rem 1rem}
+ .picks h2 {font-size:.68rem}
+}
+@media(max-width:22rem){.explore{font-size:.89rem}.details strong{font-size:.94rem}.pick{padding:.5rem}.small{font-size:.68rem}}
+
 </style>
 </head>
 <body>
@@ -103,23 +122,26 @@ background:#222438;border:1px solid var(--edge);border-radius:.85rem;font-weight
         <path fill="#fff" d="M50 26h8l-8 22h-8zM2 3h8L7 11H0Z"/>
       </svg>
       <h1>Spence<span>Tec</span></h1>
-      <p class="kicker">Marvel Rivals <i aria-hidden="true"></i> PC Solo Queue</p>
+      <p class="kicker">Variety gaming <i aria-hidden="true"></i> PC + PS5</p>
     </div>
-    <p class="tag">I main support until somebody has to tank.</p>
+    <p class="tag">Different games. Same questionable decisions.</p>
   </header>
   <div class="grid">
-    <a class="feature" href="https://www.youtube.com/watch?v=DlZOpfRwbCc">
-      <span class="art">
-        <img src="spencetec-14hp.jpg" alt="14 HP. My supports saved me." width="1920" height="1080" fetchpriority="high">
-        <span class="time">8:30</span>
-      </span>
-      <span class="watch">
-        <svg class="play" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="currentColor"/><path fill="#ffdc46" d="M16 11.5 29 20l-13 8.5Z"/></svg>
-        <span><small>Full game on YouTube</small>Watch my 43–3 Strange game</span>
-        <svg class="arrow" aria-hidden="true"><use href="#out"/></svg>
-      </span>
-    </a>
-    <nav class="stack" aria-label="Find me and my setup">
+    <section class="picks" aria-labelledby="full">
+        <h2 id="full">Full games on YouTube</h2>
+        <a class="pick" href="https://www.youtube.com/watch?v=01NY1z49K88">
+          <span class="poster"><img width="640" height="360" src="yt-01NY1z49K88.webp" alt=""></span>
+          <span class="details"><span class="game">GTA 6 · 6:10</span>
+          <strong>Two Safes. One Truck.</strong><span class="small">Brooks Boatworks · Dec 23</span></span>
+          <span class="go" aria-hidden="true">↗</span></a>
+<a class="pick" href="https://www.youtube.com/watch?v=EaZhciJMm2g">
+          <span class="poster"><img width="640" height="360" src="yt-EaZhciJMm2g.webp" alt=""></span>
+          <span class="details"><span class="game">Marvel Rivals · 14:36</span>
+          <strong>42–7 and 51,212 damage blocked</strong><span class="small">Doctor Strange · Dec 20</span></span>
+          <span class="go" aria-hidden="true">↗</span></a>
+        <a class="explore" href="index.html#games">Browse all games and clips <span aria-hidden="true">→</span></a>
+      </section>
+      <nav class="stack" aria-label="Find me and my setup">
       <div class="networks">
         <a class="social" href="https://www.youtube.com/@SpenceTecc"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><rect y="5" width="32" height="22" rx="6.5" fill="#ff293b"/><path d="M13 10.8 22 16 13 21.2Z" fill="white"/></svg><span>YouTube<small>@SpenceTecc</small></span></a>
         <a class="social" href="https://www.tiktok.com/@spencetec"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path id="note" d="M17 3h4.6c.5 4 2.9 6.5 7 6.8v4.9c-2.7-.1-5-1-7-2.4v8.9a8.8 8.8 0 1 1-7.8-8.7v5a3.95 3.95 0 1 0 3.2 3.8Z" fill="#23e7e2" transform="translate(-1.5 -1)"/><use href="#note" x="3" y="2" style="filter:hue-rotate(164deg)"/><path fill="white" d="M17 3h4.6c.5 4 2.9 6.5 7 6.8v4.9c-2.7-.1-5-1-7-2.4v8.9a8.8 8.8 0 1 1-7.8-8.7v5a3.95 3.95 0 1 0 3.2 3.8Z"/></svg><span>TikTok<small>@spencetec</small></span></a>
@@ -132,14 +154,14 @@ background:#222438;border:1px solid var(--edge);border-radius:.85rem;font-weight
       <details>
         <summary class="row">
           <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="#ffdc46" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4.5" width="27" height="18.5" rx="2.3"/><path d="M16 23v5M10 28h12M6.5 18.5h19"/></svg>
-          <span>My gaming setup<small>PC, headset &amp; recording</small></span>
+          <span>My gaming setup<small>PC, PS5 &amp; recording</small></span>
           <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
         </summary>
         <dl>
           <div><dt>Laptop</dt><dd>Lenovo Legion Pro 7 16IAX10H</dd></div>
           <div><dt>Graphics</dt><dd>GeForce RTX 5080 Laptop GPU</dd></div>
           <div><dt>Comms</dt><dd>Poly Savi 8210 UC</dd></div>
-          <div><dt>Recording</dt><dd>Outplayed</dd></div>
+          <div><dt>PC recording</dt><dd>Outplayed</dd></div><div><dt>Console</dt><dd>PlayStation 5</dd></div><div><dt>Console recording</dt><dd>PS5 Create button</dd></div>
         </dl>
       </details>
       <a class="row" href="https://www.instagram.com/spencetecgg/">
